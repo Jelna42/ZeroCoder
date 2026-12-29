@@ -1,0 +1,11 @@
+{
+  "mode": "full",
+  "version": "v1",
+  "read": true,
+  "objects": [
+    {
+      "id": "service",
+      "access": "offline"
+    }
+  ]
+}

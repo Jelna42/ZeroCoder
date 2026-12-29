@@ -1,0 +1,249 @@
+{
+  "seed": "example",
+  "task": {
+    "goal": "Проверить запись на ремонт",
+    "ids": [
+      "П27.2",
+      "П21.1",
+      "П29.3",
+      "П23.1",
+      "П27.2"
+    ],
+    "access": "Только локальные файлы",
+    "sources": [
+      "M1"
+    ],
+    "model": "Luna",
+    "effort": "high",
+    "output": "coverage",
+    "stop": "При отсутствии измерения вернуть пробел",
+    "escalate": "Спор о согласии передать профильному специалисту",
+    "package": "example",
+    "version": "v1"
+  },
+  "scope": [
+    {
+      "key": "1",
+      "version": "v1",
+      "object": "service",
+      "criterion": "П27.2",
+      "condition": "390 initial"
+    },
+    {
+      "key": "2",
+      "version": "v1",
+      "object": "service",
+      "criterion": "П21.1",
+      "condition": "390 initial"
+    },
+    {
+      "key": "3",
+      "version": "v1",
+      "object": "service",
+      "criterion": "П29.3",
+      "condition": "390 initial"
+    },
+    {
+      "key": "4",
+      "version": "v1",
+      "object": "home",
+      "criterion": "П23.1",
+      "condition": "390 initial"
+    },
+    {
+      "key": "5",
+      "version": "v1",
+      "object": "home",
+      "criterion": "П27.2",
+      "condition": "390 initial"
+    }
+  ],
+  "manifest": [
+    {
+      "key": "M1",
+      "version": "v1",
+      "path": "observation.txt",
+      "sha256": "f3ab78d9f3e919fa7a6845619dfa433f893902ee1a1b4af7b6040d7004c7999c"
+    },
+    {
+      "key": "M2",
+      "version": "v2",
+      "path": "after.txt",
+      "sha256": "6e5c187d6b6910e9abf3619bf6881787f3fc2f680664a70318ea5a7b1fb6afe8"
+    }
+  ],
+  "coverage": [
+    {
+      "key": "1",
+      "version": "v1",
+      "object": "service",
+      "criterion": "П27.2",
+      "condition": "390 initial",
+      "type": "booking",
+      "author": "A",
+      "status": "пройдено",
+      "depends": [
+        "extractor"
+      ],
+      "expected": "email",
+      "actual": "email",
+      "evidence": "M1",
+      "fragment": "line 1"
+    },
+    {
+      "key": "2",
+      "version": "v1",
+      "object": "service",
+      "criterion": "П21.1",
+      "condition": "390 initial",
+      "type": "heading",
+      "author": "A",
+      "status": "отклонение",
+      "depends": [
+        "extractor"
+      ],
+      "expected": "1 H1",
+      "actual": "0 H1",
+      "evidence": "M1",
+      "fragment": "line 1",
+      "priority": "P1",
+      "issue": "D1"
+    },
+    {
+      "key": "3",
+      "version": "v1",
+      "object": "service",
+      "criterion": "П29.3",
+      "condition": "390 initial",
+      "type": "delivery",
+      "author": "A",
+      "status": "отложено",
+      "depends": [
+        "extractor"
+      ],
+      "reason": "После разрешения владельца на отправку"
+    },
+    {
+      "key": "4",
+      "version": "v1",
+      "object": "home",
+      "criterion": "П23.1",
+      "condition": "390 initial",
+      "type": "layout",
+      "author": "A",
+      "status": "нужны данные",
+      "depends": [
+        "extractor"
+      ],
+      "reason": "У администратора запросить второй замер"
+    },
+    {
+      "key": "5",
+      "version": "v1",
+      "object": "home",
+      "criterion": "П27.2",
+      "condition": "390 initial",
+      "type": "booking",
+      "author": "A",
+      "status": "неприменимо",
+      "depends": [
+        "extractor"
+      ],
+      "reason": "На главной по заданию нет формы"
+    }
+  ],
+  "issues": [
+    {
+      "key": "D1",
+      "rows": [
+        "2"
+      ],
+      "priority": "P1",
+      "observation": "Нет H1",
+      "steps": "Сверить дерево заголовков",
+      "impact": "У страницы отсутствует основной заголовок",
+      "proposal": "Задать H1",
+      "feasibility": "Штатная настройка",
+      "owner": "C",
+      "estimate": "10 мин",
+      "acceptance": "Один содержательный H1",
+      "state": "закрыто"
+    }
+  ],
+  "reviews": [
+    {
+      "key": "1",
+      "version": "v1",
+      "reviewer": "B",
+      "date": "2026-01-01",
+      "independent": true,
+      "basis": "Проверена исходная запись, строка 1",
+      "verdict": "подтверждено",
+      "evidence": "M1",
+      "fragment": "line 1"
+    },
+    {
+      "key": "2",
+      "version": "v1",
+      "reviewer": "B",
+      "date": "2026-01-01",
+      "independent": true,
+      "basis": "Проверена исходная запись, строка 1",
+      "verdict": "подтверждено",
+      "evidence": "M1",
+      "fragment": "line 1"
+    }
+  ],
+  "fixes": [
+    {
+      "key": "D1",
+      "version": "v2",
+      "editor": "C",
+      "checker": "B",
+      "decision": "принято",
+      "replayed": true,
+      "dependencies": true,
+      "evidence": "M2",
+      "fragment": "line 1"
+    }
+  ],
+  "usage": [
+    {
+      "response": "a1",
+      "phase": "analysis",
+      "version": "v1",
+      "ids": [
+        "П27.2",
+        "П21.1"
+      ],
+      "agent": "A",
+      "model": "Luna",
+      "effort": "high",
+      "start": "10:00:00",
+      "end": "10:00:15",
+      "uncached": 120,
+      "cached": 30,
+      "output": 20,
+      "total": 170,
+      "work_s": 12,
+      "wait_s": 3,
+      "package": "example",
+      "kind": "direct"
+    }
+  ],
+  "declared": {
+    "statuses": {
+      "пройдено": 1,
+      "отклонение": 1,
+      "отложено": 1,
+      "нужны данные": 1,
+      "неприменимо": 1
+    },
+    "priorities": {
+      "P1": 1
+    },
+    "done": 2,
+    "applicable": 4
+  },
+  "conclusion": "Охват исходной версии 2/4. D1 принят на v2. Доставка отложена, устойчивость не установлена. Готовность сайта не подтверждена."
+}

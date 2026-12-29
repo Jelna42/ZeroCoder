@@ -1,0 +1,131 @@
+{
+  "seed": null,
+  "task": {
+    "goal": null,
+    "ids": [
+      null
+    ],
+    "access": null,
+    "sources": [
+      null
+    ],
+    "model": null,
+    "effort": null,
+    "output": null,
+    "stop": null,
+    "escalate": null,
+    "package": null,
+    "version": null
+  },
+  "scope": [
+    {
+      "key": null,
+      "version": null,
+      "object": null,
+      "criterion": null,
+      "condition": null
+    }
+  ],
+  "manifest": [
+    {
+      "key": null,
+      "version": null,
+      "path": null,
+      "sha256": null
+    }
+  ],
+  "coverage": [
+    {
+      "key": null,
+      "version": null,
+      "object": null,
+      "criterion": null,
+      "condition": null,
+      "type": null,
+      "author": null,
+      "status": null,
+      "depends": [],
+      "expected": null,
+      "actual": null,
+      "evidence": null,
+      "fragment": null,
+      "priority": null,
+      "issue": null,
+      "reason": null
+    }
+  ],
+  "issues": [
+    {
+      "key": null,
+      "rows": [
+        null
+      ],
+      "priority": null,
+      "observation": null,
+      "steps": null,
+      "impact": null,
+      "proposal": null,
+      "feasibility": null,
+      "owner": null,
+      "estimate": null,
+      "acceptance": null,
+      "state": null
+    }
+  ],
+  "reviews": [
+    {
+      "key": null,
+      "version": null,
+      "reviewer": null,
+      "date": null,
+      "independent": null,
+      "basis": null,
+      "verdict": null,
+      "evidence": null,
+      "fragment": null
+    }
+  ],
+  "fixes": [
+    {
+      "key": null,
+      "version": null,
+      "editor": null,
+      "checker": null,
+      "decision": null,
+      "replayed": null,
+      "dependencies": null,
+      "evidence": null,
+      "fragment": null
+    }
+  ],
+  "usage": [
+    {
+      "response": null,
+      "phase": null,
+      "version": null,
+      "ids": [
+        null
+      ],
+      "agent": null,
+      "model": null,
+      "effort": null,
+      "start": null,
+      "end": null,
+      "uncached": null,
+      "cached": null,
+      "output": null,
+      "total": null,
+      "work_s": null,
+      "wait_s": null,
+      "package": null,
+      "kind": "direct"
+    }
+  ],
+  "declared": {
+    "statuses": {},
+    "priorities": {},
+    "done": null,
+    "applicable": null
+  },
+  "conclusion": null
+}

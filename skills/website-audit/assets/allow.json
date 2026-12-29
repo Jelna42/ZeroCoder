@@ -1,0 +1,11 @@
+{
+  "approved": true,
+  "seed": "synthetic",
+  "allow": [
+    {
+      "cleared": true,
+      "path": "observation.txt",
+      "sha256": "f3ab78d9f3e919fa7a6845619dfa433f893902ee1a1b4af7b6040d7004c7999c"
+    }
+  ]
+}

@@ -1,0 +1,333 @@
+{
+  "version": "v1",
+  "origin": "https://example.org",
+  "home": "/",
+  "complete": true,
+  "map": [
+    "/",
+    "/repair"
+  ],
+  "phone": false,
+  "pages": [
+    {
+      "id": "home",
+      "version": "v1",
+      "purpose": "service",
+      "route": "/",
+      "depends": [],
+      "listed": true,
+      "menu": true,
+      "blocks": [
+        "lead"
+      ],
+      "content": "Workshop",
+      "text": "Workshop",
+      "links": [
+        {
+          "href": "repair"
+        }
+      ],
+      "links_complete": true,
+      "header": [
+        [
+          "nav",
+          "/repair"
+        ]
+      ],
+      "footer": [
+        [
+          "contact",
+          "/"
+        ]
+      ],
+      "emails": [
+        {
+          "visible": "a@example.org",
+          "href": "mailto:a@example.org"
+        }
+      ],
+      "title": "Workshop",
+      "description": "Info Workshop",
+      "fallback": {},
+      "indexable": true,
+      "rendered_h1": [
+        {
+          "text": "Workshop",
+          "visible": true
+        }
+      ],
+      "screens": {
+        "390": {
+          "width": 390,
+          "scroll": 390,
+          "loading": false,
+          "samples": [
+            [
+              0,
+              390
+            ],
+            [
+              0,
+              390
+            ]
+          ],
+          "complete": true,
+          "boxes": [
+            {
+              "id": "lead",
+              "left": 0,
+              "right": 390
+            }
+          ]
+        }
+      },
+      "forms_complete": true,
+      "forms": []
+    },
+    {
+      "id": "service",
+      "version": "v1",
+      "purpose": "service",
+      "route": "/repair",
+      "depends": [],
+      "listed": true,
+      "menu": true,
+      "blocks": [
+        "lead"
+      ],
+      "content": "Bicycle repair",
+      "text": "Bicycle repair",
+      "links": [
+        "https://example.org/"
+      ],
+      "links_complete": true,
+      "header": [
+        [
+          "nav",
+          "/repair"
+        ]
+      ],
+      "footer": [
+        [
+          "contact",
+          "/"
+        ]
+      ],
+      "emails": [
+        {
+          "visible": "a@example.org",
+          "href": "mailto:a@example.org"
+        }
+      ],
+      "title": "Bicycle repair",
+      "description": "Info Bicycle repair",
+      "fallback": {},
+      "indexable": true,
+      "rendered_h1": [
+        {
+          "text": "Bicycle repair",
+          "visible": true
+        }
+      ],
+      "screens": {
+        "390": {
+          "width": 390,
+          "scroll": 390,
+          "loading": false,
+          "samples": [
+            [
+              0,
+              390
+            ],
+            [
+              0,
+              390
+            ]
+          ],
+          "complete": true,
+          "boxes": [
+            {
+              "id": "lead",
+              "left": 0,
+              "right": 390
+            }
+          ]
+        }
+      },
+      "forms_complete": true,
+      "forms": [
+        {
+          "id": "booking",
+          "location": "body",
+          "fields": [
+            {
+              "type": "email",
+              "label": "Email",
+              "required": true
+            }
+          ],
+          "button": "Reserve",
+          "working": true,
+          "recipient": "queue-A",
+          "source": "/repair",
+          "consent": "v3"
+        }
+      ]
+    }
+  ],
+  "reference": [
+    {
+      "id": "home",
+      "version": "v1",
+      "purpose": "service",
+      "route": "/",
+      "depends": [],
+      "listed": true,
+      "menu": true,
+      "blocks": [
+        "lead"
+      ],
+      "content": "Workshop",
+      "text": "Workshop",
+      "links": [
+        {
+          "href": "repair"
+        }
+      ],
+      "links_complete": true,
+      "header": [
+        [
+          "nav",
+          "/repair"
+        ]
+      ],
+      "footer": [
+        [
+          "contact",
+          "/"
+        ]
+      ],
+      "emails": [
+        "a@example.org"
+      ],
+      "title": "Workshop",
+      "description": "Info Workshop",
+      "fallback": {},
+      "indexable": true,
+      "rendered_h1": [
+        {
+          "text": "Workshop",
+          "visible": true
+        }
+      ],
+      "screens": [
+        "390"
+      ],
+      "forms_complete": true,
+      "forms": [],
+      "h1_count": 1
+    },
+    {
+      "id": "service",
+      "version": "v1",
+      "purpose": "service",
+      "route": "/repair",
+      "depends": [
+        "home"
+      ],
+      "listed": true,
+      "menu": true,
+      "blocks": [
+        "lead"
+      ],
+      "content": "Bicycle repair",
+      "text": "Bicycle repair",
+      "links": [
+        "https://example.org/"
+      ],
+      "links_complete": true,
+      "header": [
+        [
+          "nav",
+          "/repair"
+        ]
+      ],
+      "footer": [
+        [
+          "contact",
+          "/"
+        ]
+      ],
+      "emails": [
+        "a@example.org"
+      ],
+      "title": "Bicycle repair",
+      "description": "Info Bicycle repair",
+      "fallback": {},
+      "indexable": true,
+      "rendered_h1": [
+        {
+          "text": "Bicycle repair",
+          "visible": true
+        }
+      ],
+      "screens": [
+        "390"
+      ],
+      "forms_complete": true,
+      "forms": [
+        {
+          "id": "booking",
+          "location": "body",
+          "fields": [
+            {
+              "type": "email",
+              "label": "Email",
+              "required": true
+            }
+          ],
+          "button": "Reserve",
+          "working": true,
+          "recipient": "queue-A",
+          "source": "/repair",
+          "consent": "v3"
+        }
+      ],
+      "h1_count": 1
+    }
+  ],
+  "files": [
+    {
+      "key": "M1",
+      "version": "v1",
+      "path": "observation.txt",
+      "sha256": "f3ab78d9f3e919fa7a6845619dfa433f893902ee1a1b4af7b6040d7004c7999c"
+    }
+  ],
+  "participants": [
+    "a",
+    "b"
+  ],
+  "packages": {
+    "a": [
+      {
+        "key": "M1",
+        "version": "v1",
+        "path": "observation.txt",
+        "sha256": "f3ab78d9f3e919fa7a6845619dfa433f893902ee1a1b4af7b6040d7004c7999c"
+      }
+    ],
+    "b": [
+      {
+        "key": "M1",
+        "version": "v1",
+        "path": "observation.txt",
+        "sha256": "f3ab78d9f3e919fa7a6845619dfa433f893902ee1a1b4af7b6040d7004c7999c"
+      }
+    ]
+  },
+  "supplements": {
+    "a": [],
+    "b": []
+  }
+}
