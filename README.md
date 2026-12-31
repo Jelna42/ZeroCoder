@@ -53,3 +53,14 @@ python -B -X utf8 scripts/audit.py check assets/snapshot.json out-rows.json
 - Для выполнения используйте [руководство по запуску](skills/website-audit/references/run.md), [правила](skills/website-audit/references/rules.csv) и [порядок рецензии](skills/website-audit/references/review.md).
 
 Аудит 0.2.0 — рабочая версия до повторной независимой приёмки. В комплекте есть синтетические данные и сценарии для разработчика. Контрольный прогон на реальном проекте не проводился. Работа с сохранённой копией не подтверждает доставку заявок и поведение опубликованного сайта.
+
+## Проверка перед выпуском и после публикации
+
+[Руководство и примеры целей](skills/website-audit/references/release.md) охватывают фавикон, формы, cookie и три сервиса Яндекса. Проверить [учебный журнал](skills/website-audit/assets/release-example.json) из корня репозитория можно без доступа к сайту.
+
+~~~sh
+python -B -X utf8 skills/website-audit/scripts/release.py skills/website-audit/assets/release-example.json
+python -B -X utf8 skills/website-audit/tests/release_test.py
+~~~
+
+Для отрицательного теста поменяйте в локальной копии success_hits с 1 на 2. Программа укажет, где проверить двойной подсчёт.

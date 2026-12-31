@@ -1,0 +1,61 @@
+{
+  "https": true,
+  "favicon_light": true,
+  "favicon_dark": true,
+  "policy_matches": true,
+  "archive_excluded": true,
+  "redirects_ok": true,
+  "webmaster_verified": true,
+  "sitemap_checked": true,
+  "form_consent_separate": true,
+  "cookie_settings_reopen": true,
+  "metrika": true,
+  "webvisor": true,
+  "choice_recorded": true,
+  "fields_masked": true,
+  "no_personal_data_in_events": true,
+  "no_stale_goals": true,
+  "email_click_separate": true,
+  "analytics_requests": {
+    "first": false,
+    "reject": false,
+    "accept": true,
+    "withdraw": false
+  },
+  "expected_pages": [
+    "/",
+    "/about",
+    "/blog/example"
+  ],
+  "pages": {
+    "/": {
+      "kind": "commercial",
+      "form": true,
+      "phone": "local",
+      "desktop": "local",
+      "received": true,
+      "delivered": true,
+      "success_hits": 1,
+      "segment_hits": 1,
+      "error_hits": 0,
+      "works_after_reject": true
+    },
+    "/about": {
+      "kind": "info",
+      "form": true,
+      "phone": "local",
+      "desktop": "local",
+      "received": true,
+      "delivered": true,
+      "success_hits": 1,
+      "error_hits": 0,
+      "works_after_reject": true
+    },
+    "/blog/example": {
+      "kind": "info",
+      "form": false,
+      "phone": "home",
+      "desktop": "home"
+    }
+  }
+}
